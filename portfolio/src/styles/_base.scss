@@ -1,0 +1,37 @@
+@use 'variables' as *;
+
+// ============================================================
+// BASE LAYOUT — ytc studio
+// ============================================================
+
+.container {
+  width: 100%;
+  max-width: $max-width;
+  margin: 0 auto;
+  padding-left: $container-x;
+  padding-right: $container-x;
+}
+
+.section {
+  padding-top: $sp-24;
+  padding-bottom: $sp-24;
+
+  @media (max-width: $bp-md) {
+    padding-top: $sp-16;
+    padding-bottom: $sp-16;
+  }
+}
+
+// --- Divider ---
+.rule {
+  display: block;
+  width: 100%;
+  height: 1px;
+  background: $border-light;
+}
+
+// --- Fade up reveal (used with GSAP) ---
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+}

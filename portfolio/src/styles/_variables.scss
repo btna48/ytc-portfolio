@@ -1,0 +1,78 @@
+// ============================================================
+// DESIGN TOKENS — ytc studio
+// Ref: nicholls.webflow.io — cool neutral gray, monochromatic
+// ============================================================
+
+// --- Colors ---
+$cream:         #EBEBEB;   // 主背景 — 冷中性灰
+$off-white:     #F0F0F0;   // 淺色區塊
+$warm-white:    #FFFFFF;   // 純白（header / overlay）
+
+$off-black:     #0D0D0D;   // 主文字 — 近黑
+$dark:          #0D0D0D;   // 標題（同 off-black）
+$muted:         #999999;   // 次要文字（counter、label）
+$light-muted:   #B5B5B5;   // serif 對比字、裝飾淡色
+
+$border-light:  #D0D0D0;   // 細線 hairline
+$border-warm:   #C0C0C0;   // 中等 border
+
+$accent:        #0D0D0D;   // hover — 純近黑（無彩色）
+$accent-hover:  #333333;   // 深灰 hover
+$accent-light:  #EBEBEB;   // 背景同主色
+$bg-dark:       #0D0D0D;   // 深色區塊背景
+$bg-dark-2:     #1A1A1A;   // 深色次要
+
+$red:           #C4293A;   // 備用
+$purple:        #0D0D0D;
+$warm-brown:    #777777;
+
+$white:         #FFFFFF;
+$black:         #0D0D0D;
+
+// --- Typography ---
+$font-display:  'Syne', system-ui, sans-serif;
+$font-serif:    'Cormorant Garamond', 'Noto Serif TC', Georgia, serif;
+$font-sans:     'DM Sans', 'Noto Sans TC', system-ui, sans-serif;
+
+// --- Type Scale ---
+$text-xs:       0.875rem;    // 14px — label/meta（修正：原 12px 太小）
+$text-sm:       1rem;        // 16px — small body
+$text-base:     1.0625rem;   // 17px — body
+$text-md:       1.1875rem;   // 19px — lead
+$text-lg:       1.625rem;    // 26px — h3
+$text-xl:       2.25rem;     // 36px — h2
+$text-2xl:      3.5rem;      // 56px — h1
+$text-hero:     clamp(6rem, 13vw, 13rem);  // hero display
+
+// --- Spacing ---
+$sp-1:   0.25rem;
+$sp-2:   0.5rem;
+$sp-3:   0.75rem;
+$sp-4:   1rem;
+$sp-5:   1.25rem;
+$sp-6:   1.5rem;
+$sp-7:   1.75rem;
+$sp-8:   2rem;
+$sp-10:  2.5rem;
+$sp-12:  3rem;
+$sp-16:  4rem;
+$sp-20:  5rem;
+$sp-24:  6rem;
+$sp-32:  8rem;
+
+// --- Layout ---
+$max-width:         1440px;
+$container-x:       clamp(1.5rem, 6vw, 6rem);
+$grid-gap:          clamp(1.25rem, 2.5vw, 2rem);
+
+// --- Breakpoints ---
+$bp-sm:   480px;
+$bp-md:   768px;
+$bp-lg:   1024px;
+$bp-xl:   1280px;
+
+// --- Transitions ---
+$ease-out:    cubic-bezier(0.16, 1, 0.3, 1);
+$ease-in-out: cubic-bezier(0.45, 0, 0.55, 1);
+$duration:    0.5s;
+$duration-fast: 0.25s;

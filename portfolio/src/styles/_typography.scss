@@ -1,0 +1,78 @@
+@use 'variables' as *;
+
+// ============================================================
+// TYPOGRAPHY — ytc studio
+// Bold editorial: Syne display + Cormorant serif accent + DM Sans body
+// ============================================================
+
+// --- Display / Hero ---
+// Syne Black: bold, dominant, contemporary editorial
+.t-display {
+  font-family: $font-display;
+  font-size: $text-hero;
+  font-weight: 800;
+  line-height: 0.88;
+  letter-spacing: -0.04em;
+  color: $dark;
+}
+
+// --- Headings ---
+.t-h1 {
+  font-family: $font-display;
+  font-size: $text-2xl;
+  font-weight: 700;
+  line-height: 1.0;
+  letter-spacing: -0.025em;
+  color: $dark;
+}
+
+.t-h2 {
+  font-family: $font-serif;
+  font-size: $text-xl;
+  font-weight: 300;
+  line-height: 1.1;
+  letter-spacing: -0.015em;
+  color: $dark;
+}
+
+.t-h3 {
+  font-family: $font-serif;
+  font-size: $text-lg;
+  font-weight: 400;
+  line-height: 1.25;
+  color: $dark;
+}
+
+// --- Labels — DM Sans, uppercase, tracked ---
+.t-label {
+  font-family: $font-sans;
+  font-size: $text-xs;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: $muted;
+}
+
+// --- Body ---
+.t-body {
+  font-family: $font-sans;
+  font-size: $text-base;
+  line-height: 1.8;
+  color: $off-black;
+}
+
+.t-lead {
+  font-family: $font-sans;
+  font-size: $text-md;
+  line-height: 1.75;
+  color: $muted;
+}
+
+// --- Utility ---
+.t-serif   { font-family: $font-serif; }
+.t-sans    { font-family: $font-sans; }
+.t-italic  { font-style: italic; }
+.t-light   { font-weight: 300; }
+.t-muted   { color: $muted; }
+.t-accent  { color: $accent; }
+.t-red     { color: $red; }
