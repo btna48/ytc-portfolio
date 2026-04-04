@@ -22,9 +22,8 @@ $accent-light:  #EBEBEB;   // 背景同主色
 $bg-dark:       #0D0D0D;   // 深色區塊背景
 $bg-dark-2:     #1A1A1A;   // 深色次要
 
-$red:           #C4293A;   // 備用
-$purple:        #0D0D0D;
-$warm-brown:    #777777;
+$red:           #C4293A;   // 備用強調色
+$warm-brown:    #777777;   // 中性暖灰
 
 $white:         #FFFFFF;
 $black:         #0D0D0D;
@@ -35,7 +34,7 @@ $font-serif:    'Cormorant Garamond', 'Noto Serif TC', Georgia, serif;
 $font-sans:     'DM Sans', 'Noto Sans TC', system-ui, sans-serif;
 
 // --- Type Scale ---
-$text-xs:       0.875rem;    // 14px — label/meta（修正：原 12px 太小）
+$text-xs:       0.875rem;    // 14px — label/meta
 $text-sm:       1rem;        // 16px — small body
 $text-base:     1.0625rem;   // 17px — body
 $text-md:       1.1875rem;   // 19px — lead
@@ -45,20 +44,47 @@ $text-2xl:      3.5rem;      // 56px — h1
 $text-hero:     clamp(6rem, 13vw, 13rem);  // hero display
 
 // --- Spacing ---
-$sp-1:   0.25rem;
-$sp-2:   0.5rem;
-$sp-3:   0.75rem;
-$sp-4:   1rem;
-$sp-5:   1.25rem;
-$sp-6:   1.5rem;
-$sp-7:   1.75rem;
-$sp-8:   2rem;
-$sp-10:  2.5rem;
-$sp-12:  3rem;
-$sp-16:  4rem;
-$sp-20:  5rem;
-$sp-24:  6rem;
-$sp-32:  8rem;
+$sp-1:   0.25rem;   //  4px
+$sp-2:   0.5rem;    //  8px
+$sp-3:   0.75rem;   // 12px
+$sp-4:   1rem;      // 16px
+$sp-5:   1.25rem;   // 20px
+$sp-6:   1.5rem;    // 24px
+$sp-7:   1.75rem;   // 28px
+$sp-8:   2rem;      // 32px
+$sp-10:  2.5rem;    // 40px
+$sp-12:  3rem;      // 48px
+$sp-16:  4rem;      // 64px
+$sp-20:  5rem;      // 80px
+$sp-24:  6rem;      // 96px
+$sp-32:  8rem;      // 128px
+
+// --- Border Radius ---
+$radius-xs:    2px;       // 微小圓角（tag、badge）
+$radius-sm:    4px;       // 小元素（button、input）
+$radius-md:    8px;       // 卡片、面板
+$radius-lg:    16px;      // 大卡片、圖片容器
+$radius-xl:    24px;      // Modal、Hero 圖塊
+$radius-2xl:   40px;      // 超大圓角裝飾用途
+$radius-full:  9999px;    // 膠囊形（pill button、avatar）
+
+// --- Shadows ---
+// 使用冷中性色系陰影，對應 $off-black = #0D0D0D
+$shadow-sm:    0 1px 3px rgba(13, 13, 13, 0.06),
+               0 1px 2px rgba(13, 13, 13, 0.04);   // 微浮起（hover 前）
+
+$shadow-md:    0 4px 12px rgba(13, 13, 13, 0.08),
+               0 2px 4px  rgba(13, 13, 13, 0.05);   // 卡片、下拉選單
+
+$shadow-lg:    0 12px 32px rgba(13, 13, 13, 0.10),
+               0 4px  8px  rgba(13, 13, 13, 0.06);   // 浮層、Tooltip
+
+$shadow-xl:    0 24px 64px rgba(13, 13, 13, 0.14),
+               0 8px  16px rgba(13, 13, 13, 0.08);   // Modal、Lightbox
+
+$shadow-dark:  0 12px 40px rgba(13, 13, 13, 0.50);   // 深色區塊內部投影
+
+$shadow-inset: inset 0 1px 3px rgba(13, 13, 13, 0.08);  // Input 凹陷感
 
 // --- Layout ---
 $max-width:         1440px;
@@ -71,8 +97,22 @@ $bp-md:   768px;
 $bp-lg:   1024px;
 $bp-xl:   1280px;
 
+// --- Z-Index Scale ---
+$z-hide:      -1;    // 隱藏於文件流之下
+$z-base:       0;    // 正常堆疊
+$z-raised:    10;    // 微浮起元素（hover card）
+$z-dropdown: 100;    // 下拉選單、Tooltip
+$z-sticky:   200;    // 固定 Header / Footer
+$z-overlay:  300;    // 半透明遮罩
+$z-modal:    400;    // Modal 對話框
+$z-cursor:   500;    // 自訂游標（永遠在最上層）
+$z-toast:    600;    // 通知提示（高於 Modal）
+
 // --- Transitions ---
-$ease-out:    cubic-bezier(0.16, 1, 0.3, 1);
-$ease-in-out: cubic-bezier(0.45, 0, 0.55, 1);
-$duration:    0.5s;
-$duration-fast: 0.25s;
+$ease-out:       cubic-bezier(0.16, 1, 0.3, 1);      // 強調結尾感（主要動態）
+$ease-in-out:    cubic-bezier(0.45, 0, 0.55, 1);      // 對稱緩入緩出
+$ease-spring:    cubic-bezier(0.34, 1.56, 0.64, 1);   // 彈性回彈（微互動）
+
+$duration-fast:  0.2s;   // 即時反饋（hover、focus）
+$duration:       0.45s;  // 標準動畫（page element）
+$duration-slow:  0.8s;   // 大範圍過場（hero、section reveal）
