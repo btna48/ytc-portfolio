@@ -1,0 +1,103 @@
+@use 'variables' as *;
+
+// ============================================================
+// CSS CUSTOM PROPERTIES — ytc studio
+// 將所有 SCSS 設計 token 對應為 CSS 變數，供 JS 讀取使用
+// ============================================================
+
+:root {
+
+  // --- Colors ---
+  --color-bg:           #{$cream};
+  --color-bg-light:     #{$off-white};
+  --color-bg-white:     #{$warm-white};
+  --color-bg-dark:      #{$bg-dark};
+  --color-bg-dark-2:    #{$bg-dark-2};
+
+  --color-text:         #{$off-black};
+  --color-text-muted:   #{$muted};
+  --color-text-light:   #{$light-muted};
+
+  --color-border:       #{$border-light};
+  --color-border-mid:   #{$border-warm};
+
+  --color-accent:       #{$accent};
+  --color-accent-hover: #{$accent-hover};
+  --color-accent-light: #{$accent-light};
+  --color-red:          #{$red};
+
+  --color-white:        #{$white};
+  --color-black:        #{$black};
+
+  // --- Typography ---
+  --font-display: #{$font-display};
+  --font-serif:   #{$font-serif};
+  --font-sans:    #{$font-sans};
+
+  // --- Type Scale ---
+  --text-xs:    #{$text-xs};
+  --text-sm:    #{$text-sm};
+  --text-base:  #{$text-base};
+  --text-md:    #{$text-md};
+  --text-lg:    #{$text-lg};
+  --text-xl:    #{$text-xl};
+  --text-2xl:   #{$text-2xl};
+  --text-hero:  #{$text-hero};
+
+  // --- Spacing ---
+  --sp-1:   #{$sp-1};
+  --sp-2:   #{$sp-2};
+  --sp-3:   #{$sp-3};
+  --sp-4:   #{$sp-4};
+  --sp-5:   #{$sp-5};
+  --sp-6:   #{$sp-6};
+  --sp-7:   #{$sp-7};
+  --sp-8:   #{$sp-8};
+  --sp-10:  #{$sp-10};
+  --sp-12:  #{$sp-12};
+  --sp-16:  #{$sp-16};
+  --sp-20:  #{$sp-20};
+  --sp-24:  #{$sp-24};
+  --sp-32:  #{$sp-32};
+
+  // --- Border Radius ---
+  --radius-xs:   #{$radius-xs};
+  --radius-sm:   #{$radius-sm};
+  --radius-md:   #{$radius-md};
+  --radius-lg:   #{$radius-lg};
+  --radius-xl:   #{$radius-xl};
+  --radius-2xl:  #{$radius-2xl};
+  --radius-full: #{$radius-full};
+
+  // --- Shadows ---
+  --shadow-sm:    #{$shadow-sm};
+  --shadow-md:    #{$shadow-md};
+  --shadow-lg:    #{$shadow-lg};
+  --shadow-xl:    #{$shadow-xl};
+  --shadow-dark:  #{$shadow-dark};
+  --shadow-inset: #{$shadow-inset};
+
+  // --- Z-Index ---
+  --z-hide:     #{$z-hide};
+  --z-base:     #{$z-base};
+  --z-raised:   #{$z-raised};
+  --z-dropdown: #{$z-dropdown};
+  --z-sticky:   #{$z-sticky};
+  --z-overlay:  #{$z-overlay};
+  --z-modal:    #{$z-modal};
+  --z-cursor:   #{$z-cursor};
+  --z-toast:    #{$z-toast};
+
+  // --- Transitions ---
+  --ease-out:      #{$ease-out};
+  --ease-in-out:   #{$ease-in-out};
+  --ease-spring:   #{$ease-spring};
+  --duration-fast: #{$duration-fast};
+  --duration:      #{$duration};
+  --duration-slow: #{$duration-slow};
+
+  // --- Layout ---
+  --max-width:    #{$max-width};
+  --container-x:  #{$container-x};
+  --grid-gap:     #{$grid-gap};
+}
